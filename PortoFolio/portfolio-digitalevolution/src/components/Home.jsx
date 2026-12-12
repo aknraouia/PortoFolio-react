@@ -21,7 +21,7 @@ export default function Home() {
       </div>
 
       <div className="hero-imagen">
-        { <img src="public/img/pic.jpg" alt="Tu nombre" />}
+        { <img src="/img/pic.jpg" alt="Tu nombre" />}
       </div>
     </section>
   );
