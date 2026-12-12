@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "titulo": "Catálogo de series",
+    "descripcion": "Catálogo de series al estilo Netflix con tarjetas que muestran la imagen, la edad recomendada, el año y la sinopsis.",
+    "categoria": "HTML/CSS",
+    "tecnologias": ["HTML", "CSS"],
+    "imagen": "series.png",
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": 2,
+    "titulo": "Rocket Store",
+    "descripcion": "Tienda online de zapatillas con etiquetas de novedad, descuentos y productos agotados.",
+    "categoria": "HTML/CSS",
+    "tecnologias": ["HTML", "CSS"],
+    "imagen": "tienda.png",
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": 3,
+    "titulo": "Blog de viajes",
+    "descripcion": "Maquetación de un blog con cabecera, menú de navegación, entrada principal, barra lateral y pie de página.",
+    "categoria": "HTML/CSS",
+    "tecnologias": ["HTML", "CSS"],
+    "imagen": "blog.png",
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": 4,
+    "titulo": "React Notes",
+    "descripcion": "App de notas donde puedes crear, buscar y borrar notas, con contador de caracteres y modo claro/oscuro.",
+    "categoria": "React",
+    "tecnologias": ["React", "useState", "useEffect"],
+    "imagen": "notas.png",
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": 5,
+    "titulo": "Calculadora",
+    "descripcion": "Calculadora con las operaciones básicas, pantalla con el resultado y botón para limpiar.",
+    "categoria": "React",
+    "tecnologias": ["React", "useState"],
+    "imagen": "calculadora.png",
+    "github": "#",
+    "demo": "#"
+  },
+  {
+    "id": 6,
+    "titulo": "Our Tours",
+    "descripcion": "Listado de viajes con precio, descripción desplegable con \"Read More\" y botón para descartar los que no interesan.",
+    "categoria": "React",
+    "tecnologias": ["React", "useState", "useEffect"],
+    "imagen": "tours.png",
+    "github": "#",
+    "demo": "#"
+  }
+]
